@@ -15,9 +15,9 @@ pip install -r requirements.txt
 ```
 
 Libraries used:
-TensorFlow
-NumPy
-Pillow (PIL)
+TensorFlow,
+NumPy,
+Pillow (PIL),
 Tkinter (Built-in with Python)
 
 ## How to Train the Model
@@ -31,7 +31,7 @@ Simply run the train.py file using VSCODE or prefered IDE, or simply run the fil
 
 ## Notes
 
-Increase **EPOCHS** for better accuracy
+Increase **EPOCHS** for better accuracy.
 Default used: **15 EPOCHS**
 
 ## How to Run the App
@@ -48,11 +48,13 @@ Simply run the app.py file using VSCODE or prefered IDE, or simply run the file 
 The dataset is **NOT** included in this repository.
 
 To use your own dataset:
+```text
 dataset/
  ├── eczema/
  ├── melanoma/
  ├── normal/
  ├── warts/
+```
 make the above folders and make sure the names of the folders are the names of the diseases
 ### Important Notes
 Dataset images are sourced from online datasets and are not owned by me.
